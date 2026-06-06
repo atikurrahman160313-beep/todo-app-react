@@ -3,13 +3,10 @@ import TodoContext from "./TodoContext";
 import { todoReducer, initialState } from "./todoReducer";
 
 const TodoProvider = ({ children }) => {
-  // Load from localStorage on initial render
   const [state, dispatch] = useReducer(todoReducer, initialState, () => {
     const savedTodos = localStorage.getItem("todos");
     return savedTodos ? { todos: JSON.parse(savedTodos) } : initialState;
   });
-
-  // Save to localStorage whenever todos change
   useEffect(() => {
     localStorage.setItem("todos", JSON.stringify(state.todos));
   }, [state.todos]);

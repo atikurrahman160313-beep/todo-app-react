@@ -1,5 +1,3 @@
-//TodoForm.jsx
-//Input + Add button
 import { useState } from "react";
 
 const TodoForm = ({ onAddTodo }) => {

@@ -1,4 +1,3 @@
-/*TodoApp.css*/
 * {
   margin: 0;
   padding: 0;
@@ -33,20 +32,19 @@ body {
   color: var(--text);
   transition: all 0.3s ease;
   min-height: 100vh;
-  display: flex;                    /* Add this */
-  justify-content: center;          /* Add this */
-  align-items: center;              /* Add this */
+  display: flex;                    
+  justify-content: center;          
+  align-items: center;             
 }
 
 .todo-app {
   max-width: 600px;
-  width: 100%;                      /* Add this */
+  width: 100%;                      
   margin: 0 auto;
   padding: 2rem;
-  min-height: auto;                 /* Change from 100vh to auto */
+  min-height: auto;                
 }
 
-/* Header Styles */
 .header {
   text-align: center;
   margin-bottom: 2.5rem;
@@ -69,7 +67,6 @@ body {
   font-size: 1.1rem;
 }
 
-/* Form Styles */
 .todo-form {
   display: flex;
   gap: 1rem;
@@ -191,7 +188,6 @@ body {
   transform: scale(1.1);
 }
 
-/* Footer Styles */
 .footer {
   text-align: center;
   padding: 1.5rem;
@@ -205,7 +201,6 @@ body {
   font-size: 0.9rem;
 }
 
-/* Animations */
 @keyframes fadeInUp {
   from {
     opacity: 0;
@@ -239,7 +234,6 @@ body {
   }
 }
 
-/* Empty State */
 .empty-state {
   text-align: center;
   padding: 3rem;
@@ -252,7 +246,6 @@ body {
   margin-bottom: 0.5rem;
 }
 
-/* Responsive Design */
 @media (max-width: 768px) {
   .todo-app {
     padding: 1rem;
@@ -267,7 +260,7 @@ body {
   }
   
   .todo-input {
-    font-size: 16px; /* Prevents zoom on iOS */
+    font-size: 16px; 
   }
   
   .add-btn {
@@ -283,7 +276,6 @@ body {
   }
 }
 
-/* Dark/Light Theme Toggle */
 .theme-toggle {
   position: fixed;
   top: 1rem;

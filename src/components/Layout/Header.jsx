@@ -1,5 +1,3 @@
-//Header.jsx
-// App header
 const Header = () => {
   return (
     <header className="header">

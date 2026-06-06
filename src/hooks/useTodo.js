@@ -1,4 +1,3 @@
-//useTodo.js
 import { useContext } from 'react';
 import TodoContext from '../context/TodoContext';
 

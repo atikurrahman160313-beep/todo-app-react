@@ -1,5 +1,3 @@
-//TodoItem.jsx
-// Single todo item
 const TodoItem = ({ todo, onDelete, onToggle }) => {
   return (
     <div className={`todo-item ${todo.completed ? "completed" : ""}`}>

@@ -1,4 +1,3 @@
-//Empty State.jsx
 const EmptyState = () => {
   return (
     <div className="empty-state">

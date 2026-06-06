@@ -1,5 +1,3 @@
-//TodoList.jsx
-// List of todos
 import TodoItem from "./TodoItem";
 import EmptyState from "./EmptyState";
 

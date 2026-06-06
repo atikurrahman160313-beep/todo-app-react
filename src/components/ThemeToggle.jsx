@@ -1,5 +1,3 @@
-//ThemeToggle.jsx
-
 import { useState, useEffect } from "react";
 
 const ThemeToggle = () => {
